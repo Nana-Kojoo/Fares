@@ -1,0 +1,174 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+    }
+    body {
+      background: #fff;
+      color: #111;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    header {
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 25px;
+    }
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.4rem;
+    }
+    header .logo i {
+      font-size: 1.6rem;
+    }
+    .page-title {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+    .search-box {
+      width: 100%;
+      max-width: 500px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-bottom: 35px;
+      position: relative;
+    }
+    .search-box .fields {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      position: relative;
+    }
+    .search-box .field {
+      display: flex;
+      border: 1px solid #111;
+      border-radius: 30px;
+      overflow: hidden;
+      background: #f9f9f9;
+    }
+    .search-box .field label {
+      padding: 14px;
+      background: #111;
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 70px;
+    }
+    .search-box .field input {
+      flex: 1;
+      padding: 14px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      background: transparent;
+    }
+    .swap-btn {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff;
+      border: 1px solid #111;
+      border-radius: 50%;
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1.2rem;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: background 0.3s ease;
+    }
+    .swap-btn:hover {
+      background: #f0f0f0;
+    }
+    .search-box button.search-btn {
+      background: #111;
+      color: #fff;
+      border: none;
+      padding: 14px 20px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 500;
+      border-radius: 30px;
+      transition: background 0.3s ease;
+    }
+    .search-box button.search-btn:hover {
+      background: #333;
+    }
+    .fares {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .fare-card {
+      border: 1px solid #e5e5e5;
+      border-radius: 16px;
+      padding: 18px 20px;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .fare-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+    .fare-card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+    .fare-card span {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #111;
+    }
+    footer {
+      margin-top: auto;
+      font-size: 0.85rem;
+      color: #777;
+      padding: 15px;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+      .page-title {
+        font-size: 1.6rem;
+      }
+      .search-box .field input {
+        font-size: 0.95rem;
+      }
+      .search-box button.search-btn {
+        font-size: 0.95rem;
+      }
+      .fare-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+    }
